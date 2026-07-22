@@ -1,3 +1,4 @@
+# System files and tools.
 *.docx
 *.doc
 *.xlsx
@@ -5,8 +6,32 @@
 .DS_Store
 Thumbs.db
 
+# Development environments and IDEs
 .idea/
 .vscode/
 *.suo
 *.ntvs*
 *.njsproj
+
+# Environment and credentials
+**/.env
+**/.env.*
+!**/.env.example
+
+# Tsuchi delver godot - Engine specifications
+**/tsuchi-delver-godot/.godot/
+**/tsuchi-delver-godot/.import/
+**/tsuchi-delver-godot/export_presets.cfg
+**/tsuchi-delver-godot/builds/
+
+# Tsuchi delver control panel - Laravel/Web dependencies
+**/tsuchi-delver-control-panel/vendor/
+**/tsuchi-delver-control-panel/node_modules/
+**/tsuchi-delver-control-panel/public/storage
+**/tsuchi-delver-control-panel/storage/*.key
+**/tsuchi-delver-control-panel/bootstrap/cache/*
+**/tsuchi-delver-control-panel/public/build/
+
+# Log files
+**/*.log
+**/*.crash
